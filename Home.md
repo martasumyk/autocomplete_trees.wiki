@@ -1,3 +1,3 @@
 Welcome to the autocomplete_trees wiki!
 
-Hello
+In this project we have implemented suffix and prefix trees. 
