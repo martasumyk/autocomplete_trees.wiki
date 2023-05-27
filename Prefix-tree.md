@@ -8,3 +8,4 @@ For example, if we have word 'banana', firstly we look if in the children of cur
 Our prefix tree support such operations: insertion of the word, compession.
 
 * Compression:
+When we want to compress our prefix tree, we look for nodes that have only one child and connect them into one node. With this algorithm, our tree becomes much more smaller.
