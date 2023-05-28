@@ -4,7 +4,7 @@ Each node of a prefix tree contains a single character and dictionary with child
 
 * Building:
 
-Firstly, we built prefix tree based on the insertion of each word in the tree. The first current node of each prefix tree is always an empty string.
+Firstly, we built prefix tree based on the insertion of each word in the tree. The first current node of each prefix tree is always an empty string. Each node can pottentially have number of children equivalent to number of letters in alphabet (so it`s 26 for English alphabet and 33 for Ukrainian).
 
 * Compression:
 
