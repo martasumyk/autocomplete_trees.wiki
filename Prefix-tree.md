@@ -6,6 +6,10 @@ Each node of a prefix tree contains a single character and dictionary with child
 
 Firstly, we built prefix tree based on the insertion of each word in the tree. The first current node of each prefix tree is always an empty string. Each node can pottentially have number of children equivalent to number of letters in alphabet (so it`s 26 for English alphabet and 33 for Ukrainian).
 
+![image](https://github.com/martasumyk/autocomplete_trees/assets/116710765/8db8d308-a41d-4931-b8f2-0f14b6ef5e2d)
+
+That`s how the prefix tree for the phrase "Hello world!" will look like (the orange nodes represents the end of the words).
+
 * Compression:
 
 When we want to compress our prefix tree, we look for nodes that have only one child and connect them into one node. With this algorithm, our tree becomes much more smaller.
