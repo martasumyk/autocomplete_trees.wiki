@@ -1,4 +1,4 @@
-Prefix trees can be used to implement data structures like sets and associative arrays, but the most common using is when we need to search.
+Prefix trees (tries) can be used to implement data structures like sets and associative arrays, but the most common using is when we need to search.
 Each node of a prefix tree contains a single character and dictionary with children nodes and their values.
 
 
