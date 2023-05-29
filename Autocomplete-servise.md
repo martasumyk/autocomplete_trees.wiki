@@ -1,4 +1,4 @@
-Autocomplete servise shows reccomendations based on the prefix given by the user.
+Autocomplete servise shows reccomendations based on the prefix given by the user. It is used to find something with less typing efforts.
 
 ![image](https://github.com/martasumyk/autocomplete_trees/assets/116710765/69e989ff-d0a2-4e61-9734-c969050e1b16)
 
