@@ -16,6 +16,8 @@ Firstly, we built prefix tree based on the insertion of each word in the tree. T
 
 That`s how the prefix tree for the phrase "Hello world!" will look like (the orange nodes represents the end of the words).
 
+The time complexity of buidling a tree will be proporional to sum of length of all words from which we are building a tree.
+
 * Compression:
 
 When we want to compress our prefix tree, we look for nodes that have only one child and connect them into one node. With this algorithm, our tree becomes much more smaller, but if we want to find something, it becomes harder. So we use it only to store tree with less memory capacity, but not to find words.
